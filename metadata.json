@@ -1,0 +1,6 @@
+{
+  "name": "LOVE STORIES CARD",
+  "description": "منصة تسجيل العملاء والتجار للحصول على بطاقة LOVE STORIES CARD المجانية لمدة عام عبر واتساب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

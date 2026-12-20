@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-display: "Amiri", "IBM Plex Sans Arabic", Georgia, serif;
+  --color-obsidian: #060607;
+  --color-obsidian-soft: #0e0e11;
+  --color-obsidian-elevated: #141418;
+  --color-gold-light: #f3da8b;
+  --color-gold: #d4af37;
+  --color-gold-deep: #9c7a22;
+  --color-crimson: #c41e3a;
+  --color-crimson-soft: #8f172b;
+  --color-ivory: #f4efe6;
+  --color-sand: #a89f91;
+}
+
+@layer base {
+  html {
+    background-color: #060607;
+    color: #f4efe6;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100svh;
+    background-color: #060607;
+    background-image:
+      radial-gradient(ellipse 70% 45% at 50% 0%, rgba(212, 175, 55, 0.08), transparent 65%),
+      radial-gradient(ellipse 40% 30% at 85% 15%, rgba(196, 30, 58, 0.045), transparent 70%);
+    overflow-x: hidden;
+  }
+
+  button,
+  a,
+  input,
+  select {
+    font-family: inherit;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+.text-gold-metallic {
+  background: linear-gradient(135deg, #fcebb6 0%, #d4af37 48%, #b38728 75%, #f3da8b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.btn-gold-luxury {
+  background: linear-gradient(135deg, #f3da8b 0%, #d4af37 50%, #b58927 100%);
+  color: #0a0906;
+  box-shadow:
+    0 10px 30px -10px rgba(212, 175, 55, 0.45),
+    inset 0 1px 0 rgba(255, 250, 224, 0.65);
+}
+
+.btn-gold-luxury:hover {
+  background: linear-gradient(135deg, #fae8ad 0%, #e0be4a 50%, #c49730 100%);
+  box-shadow:
+    0 14px 36px -10px rgba(212, 175, 55, 0.6),
+    inset 0 1px 0 rgba(255, 252, 235, 0.8);
+}
+
+.btn-gold-luxury:active {
+  transform: translateY(1px);
+}
+
+.gold-hairline {
+  border-color: rgba(212, 175, 55, 0.24);
+}
+
+.gold-hairline-strong {
+  border-color: rgba(212, 175, 55, 0.58);
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 240ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Custom dark select arrow styling */
+select.luxury-select {
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23d4af37' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: left 1rem center;
+  background-size: 1rem;
+}
+
+select.luxury-select option {
+  background-color: #111114;
+  color: #f4efe6;
+}
